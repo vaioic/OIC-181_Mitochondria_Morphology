@@ -1,9 +1,3 @@
-# Project_Template
-Serves as the template for new projects
+# OIC-181 Mitochondria Morphology
 
-Python Environment:
-```
-Packages listed here
-```
-
-Describe content of subfolders, if applicable.
+Conda env can be created with [yaml file](/CZI-env.yaml)
